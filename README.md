@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**simon-ami/simon-ami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Simon 👋
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently working on **my Masters**
+- 📫 Reach me at **[sbenedict@gmx.de](mailto:sbenedict@gmx.de)**
+
+
+
+<p>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=simon-ami&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=simon-ami&layout=compact&langs_count=6&theme=transparent&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=simon-ami&theme=transparent&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<a href="https://github.com/sponsors/simon-ami"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Sponsor-GitHub-21262d?style=for-the-badge&labelColor=161b22&logo=githubsponsors&logoColor=ea4aaa" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Sponsor-GitHub-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=githubsponsors&logoColor=bf3989" /><img alt="GitHub Sponsors" src="https://img.shields.io/badge/Sponsor-GitHub-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=githubsponsors&logoColor=bf3989" /></picture></a>
+<a href="https://ko-fi.com/simonami"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Support-Ko--fi-21262d?style=for-the-badge&labelColor=161b22&logo=kofi&logoColor=7aa2f7" /><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/Support-Ko--fi-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=kofi&logoColor=0969da" /><img alt="Ko-fi" src="https://img.shields.io/badge/Support-Ko--fi-eaeef2?style=for-the-badge&labelColor=f6f8fa&logo=kofi&logoColor=0969da" /></picture></a>
